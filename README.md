@@ -4,6 +4,8 @@
 
 I build web applications that help people make sense of data. Soko Live links map alerts to their sources, and JupiTech Data Intelligence Studio helps analysts check the figures behind a sales report.
 
+**Security training** · OPSWAT Introduction to Critical Infrastructure Protection (ICIP), earned November 2026. [Badge criteria on Credly](https://www.credly.com/org/opswat/badge/opswat-introduction-to-critical-infrastructure-protection-icip)
+
 ## Selected work
 
 ### Soko Live
