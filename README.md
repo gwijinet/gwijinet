@@ -2,7 +2,7 @@
 
 **Full-stack developer and ICT support professional in Dar es Salaam, Tanzania.**
 
-I build web applications that make information easier to use. My projects range from mapping economic and weather data across East Africa to helping customers find products and branches on a phone.
+I build web applications that help people make sense of data. Soko Live links map alerts to their sources, and JupiTech Data Intelligence Studio helps analysts check the figures behind a sales report.
 
 ## Selected work
 
@@ -12,11 +12,13 @@ I built a Next.js map that brings together World Bank inflation figures, GDACS h
 
 [Explore the East Africa map](https://soko-live-virid.vercel.app/)
 
-### Falcon Plastics
+### JupiTech Data Intelligence Studio
 
-I designed a mobile-first catalogue for a Tanzanian manufacturer. Visitors can browse products, locate branches in Dar es Salaam and Mwanza, and find the dealer enquiry form from their phones.
+I built a browser-based analytics studio for CSV and Excel files. Select **Load sample sales** to see it find a duplicate among 721 sample records and compare 24 months of sales in Tanzanian shillings by region. Automated tests check that the regional totals add up to the overall figure.
 
-[Browse the catalogue](https://falcon-plastics.netlify.app/)
+The forecasting workspace compares models on historical sales and measures their errors on later months held back for testing. Analysts can export results to Excel or PDF while the source spreadsheet stays in their browser.
+
+[Try the analytics studio](https://jupitech-data-intelligence.vercel.app/)
 
 ## Tools I work with
 
